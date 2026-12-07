@@ -8,7 +8,9 @@
     "backgroundColor": "#080702",
     "userInterfaceStyle": "dark",
     "owner": "atothemb",
-    "plugins": ["expo-status-bar"],
+    "plugins": [
+      "expo-status-bar"
+    ],
     "android": {
       "package": "app.shelfjar.place.o4x8qa",
       "versionCode": 1,
@@ -34,6 +36,11 @@
         "android.permission.READ_MEDIA_VIDEO",
         "android.permission.REQUEST_INSTALL_PACKAGES"
       ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0ee57a6f-7653-423f-a125-284a53444d74"
+      }
     }
   }
 }
