@@ -37,6 +37,12 @@
         "android.permission.REQUEST_INSTALL_PACKAGES"
       ]
     },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/0ee57a6f-7653-423f-a125-284a53444d74"
+    },
     "extra": {
       "eas": {
         "projectId": "0ee57a6f-7653-423f-a125-284a53444d74"
