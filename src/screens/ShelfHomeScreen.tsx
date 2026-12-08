@@ -106,6 +106,14 @@ export function ShelfHomeScreen({ navigation }: Props) {
         >
           <Text style={styles.buttonText}>Take the last down</Text>
         </Pressable>
+        <Pressable
+          onPress={() => navigation.navigate("ShelfPage")}
+          accessibilityRole="button"
+          accessibilityLabel="Open the shelf"
+          style={({ pressed }) => [styles.pageButton, pressed && styles.pressed]}
+        >
+          <Text style={styles.pageText}>Open the shelf</Text>
+        </Pressable>
       </View>
     </View>
   );
@@ -190,6 +198,21 @@ const styles = StyleSheet.create({
   },
   buttonText: {
     color: shelfTheme.ink,
+    fontSize: 18,
+    fontWeight: "700",
+  },
+  pageButton: {
+    backgroundColor: shelfTheme.row,
+    minHeight: 54,
+    borderRadius: 14,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: 16,
+    borderWidth: 1.5,
+    borderColor: shelfTheme.accent,
+  },
+  pageText: {
+    color: shelfTheme.accent,
     fontSize: 18,
     fontWeight: "700",
   },

@@ -3,11 +3,13 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 
 import { ShelfHomeScreen } from "../screens/ShelfHomeScreen";
 import { ShelfListScreen } from "../screens/ShelfListScreen";
+import { ShelfPageScreen } from "../shelf/ShelfPageScreen";
 import { shelfTheme } from "../theme/shelfTheme";
 
 export type ShelfRouteList = {
   ShelfHome: undefined;
   ShelfList: undefined;
+  ShelfPage: undefined;
 };
 
 const Stack = createNativeStackNavigator<ShelfRouteList>();
@@ -40,6 +42,7 @@ export function ShelfNavigator() {
       >
         <Stack.Screen name="ShelfHome" component={ShelfHomeScreen} options={{ headerShown: false }} />
         <Stack.Screen name="ShelfList" component={ShelfListScreen} options={{ title: "Jars" }} />
+        <Stack.Screen name="ShelfPage" component={ShelfPageScreen} options={{ title: "The shelf" }} />
       </Stack.Navigator>
     </NavigationContainer>
   );
